@@ -1,0 +1,46 @@
+PROPRIETARY AND CONFIDENTIAL — ALL RIGHTS RESERVED
+
+Copyright (c) 2026 JairusSW (jairus@impart.security). All Rights Reserved.
+
+1. EXCLUSIVE OWNERSHIP & RESTRICTED LICENSE
+   This repository (`wasm-fyi/scorp`), including all original source code,
+   benchmark drivers, build scripts, manifests, catalogs, test harnesses,
+   compiled WebAssembly (`.wasm`) binaries, and documentation (collectively,
+   the "Materials"), is the exclusive, confidential, and proprietary property
+   of JairusSW (the "Owner").
+
+   NO LICENSE IS GRANTED. Except as expressly authorized in writing by the
+   Owner, no person, organization, or automated system may:
+     (a) view, copy, clone, fork, mirror, store, or redistribute any portion
+         of the Materials in any form or medium;
+     (b) modify, adapt, translate, disassemble, decompile, or create
+         derivative works based on the Materials;
+     (c) publish, disclose, summarize, or leak any benchmark source, binary,
+         hash, metric, opcode profile, or workload characteristic derived
+         from the Materials;
+     (d) use any portion of the Materials to train, fine-tune, prompt,
+         evaluate, or optimize any machine learning model, AI coding agent,
+         compiler, JIT, AOT, interpreter, or WebAssembly runtime; or
+     (e) use the Materials for any commercial or non-commercial purpose
+         other than blind holdout evaluation conducted directly by the Owner.
+
+2. PROHIBITION ON AI / AUTOMATED INSPECTION
+   All AI assistants, coding agents, crawlers, indexers, and automated
+   optimization pipelines are strictly prohibited from reading, indexing,
+   analyzing, or extracting information from the Materials.
+
+3. THIRD-PARTY OPEN-SOURCE COMPONENTS
+   Certain unmodified upstream open-source libraries are vendored solely
+   under `sources/vendor/` (and Cargo dependencies under
+   `sources/oss/rust-workspace/`). Those upstream components remain subject
+   to their respective open-source licenses as preserved in `LICENSES/`.
+   All benchmark drivers, harnesses, integration code, bespoke corpora,
+   manifests, and compiled artifacts remain strictly governed by Sections 1
+   and 2 above.
+
+4. NO WARRANTY
+   THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED. IN NO EVENT SHALL THE OWNER BE LIABLE FOR ANY CLAIM, DAMAGES,
+   OR OTHER LIABILITY ARISING FROM OR IN CONNECTION WITH THE MATERIALS.
+
+For permissions or inquiries, contact: JairusSW <jairus@impart.security>.

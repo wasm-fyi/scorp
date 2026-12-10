@@ -1,0 +1,14 @@
+{
+  "name": "wasm-fyi-scorp",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/build.mjs --verify-only"
+  },
+  "devDependencies": {
+    "assemblyscript": "^0.28.21"
+  }
+}

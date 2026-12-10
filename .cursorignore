@@ -1,0 +1,7 @@
+sources/
+wasm/
+scripts/
+manifest.json
+catalog.json
+results/
+vault/

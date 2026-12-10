@@ -1,0 +1,22 @@
+node_modules/
+target/
+.zig-cache/
+zig-out/
+*.o
+*.a
+*.raw.wasm
+.DS_Store
+
+# Plaintext holdout payload — stays encrypted in vault/scorp.tar.gz.enc!
+# Only decrypt ephemerally at runtime via `node scripts/vault.mjs run -- ...`
+# or temporarily for maintenance via `node scripts/vault.mjs decrypt`.
+manifest.json
+catalog.json
+wasm/
+sources/
+scripts/specs/
+scripts/build.mjs
+scripts/common.mjs
+scripts/bench-pair.mjs
+results/
+LICENSES/
